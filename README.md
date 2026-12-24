@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Muhammad Afiq Zaini**, Network Engineer based in Sepang, Selangor, Malaysia.
 
-Live site: https://afiqzaini4-gif.github.io
+Live site: https://afiqshelby.github.io
 
 ## Services
 
